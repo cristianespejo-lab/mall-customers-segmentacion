@@ -1,0 +1,201 @@
+genero,edad,educacion,estado_civil,ingreso_anual_kusd,puntaje_gasto,outlier_ingreso,grupo_edad,id_seudonimo
+Masculino,19,Enseñanza media,Casado/a,15,39,0,18-29,d9f01ce10d
+Masculino,21,Universitario,Soltero/a,15,81,0,18-29,1075cd9441
+Femenino,20,Universitario,Casado/a,16,6,0,18-29,f3a3551d70
+Femenino,23,Enseñanza media,No informado,16,77,0,18-29,7a22849b3a
+Femenino,31,Sin estudios,Casado/a,17,40,0,30-44,996cda2071
+Femenino,22,Universitario,Casado/a,17,76,0,18-29,5686088325
+Femenino,35,No informado,Casado/a,18,6,0,30-44,2e9d72d0da
+Femenino,23,Enseñanza media,No informado,18,94,0,18-29,213410988a
+Masculino,64,Sin estudios,Soltero/a,19,3,0,60+,ca643772de
+Femenino,30,Universitario,Soltero/a,19,72,0,30-44,08344cf78f
+Masculino,67,Sin estudios,No informado,19,14,0,60+,ed20f2b184
+Femenino,35,No informado,Casado/a,19,99,0,30-44,3cb94525dd
+Femenino,58,Técnico,Soltero/a,20,15,0,45-59,3502d41e45
+Femenino,24,Universitario,No informado,20,77,0,18-29,8cd57236e8
+Masculino,37,Universitario,Casado/a,20,13,0,30-44,e3ad0d5995
+Masculino,22,No informado,No informado,20,79,0,18-29,f479444d70
+Femenino,35,Postgrado,Soltero/a,21,35,0,30-44,0e8a157a4d
+Masculino,20,No informado,Casado/a,21,66,0,18-29,60651c8b11
+Masculino,52,Enseñanza media,Casado/a,23,29,0,45-59,3027314aa7
+Femenino,35,Universitario,Casado/a,23,98,0,30-44,dc2e15c067
+Masculino,35,Doctorado,Divorciado/a,24,35,0,30-44,e130c71983
+Masculino,25,Universitario,Casado/a,24,73,0,18-29,719ac145d8
+Femenino,46,Enseñanza media,Casado/a,25,5,0,45-59,0ca1736803
+Masculino,31,No informado,Soltero/a,25,73,0,30-44,67e0fd357f
+Femenino,54,No informado,Casado/a,28,14,0,45-59,c75b35eb37
+Masculino,29,Universitario,Soltero/a,28,82,0,18-29,4fa967aec6
+Femenino,45,Enseñanza media,No informado,28,32,0,45-59,425c9cfe53
+Masculino,35,No informado,Casado/a,28,61,0,30-44,4da1720bde
+Femenino,40,Sin estudios,Soltero/a,29,31,0,30-44,ea99c851bf
+Femenino,23,Enseñanza media,Casado/a,29,87,0,18-29,c95575cf6a
+Masculino,60,No informado,Casado/a,30,4,0,60+,abeab12e31
+Femenino,21,Sin estudios,Casado/a,30,73,0,18-29,23e21019af
+Masculino,53,Universitario,Casado/a,33,4,0,45-59,1ffbae6c77
+Masculino,18,Técnico,Casado/a,33,92,0,18-29,0eb9da1e2d
+Femenino,49,Universitario,Casado/a,33,14,0,45-59,67d5762ee7
+Femenino,21,Técnico,Soltero/a,33,81,0,18-29,772109aaeb
+Femenino,42,Universitario,Casado/a,34,17,0,30-44,34cee63ade
+Femenino,30,Enseñanza media,Casado/a,34,73,0,30-44,a8e124a3fb
+Femenino,36,Universitario,No informado,37,26,0,30-44,ef45ddfdc7
+Femenino,20,Doctorado,Casado/a,37,75,0,18-29,4b70199fa6
+Femenino,65,Universitario,Soltero/a,38,35,0,60+,e6d757dea5
+Masculino,24,No informado,Casado/a,38,92,0,18-29,dd7b622b37
+Masculino,48,Técnico,Soltero/a,39,36,0,45-59,6e58658e19
+Femenino,31,Enseñanza media,Casado/a,39,61,0,30-44,72ddc3c925
+Femenino,49,Universitario,Soltero/a,39,28,0,45-59,3e1b2c450c
+Femenino,24,Sin estudios,Soltero/a,39,65,0,18-29,cd481b8a5e
+Femenino,50,Doctorado,Casado/a,40,55,0,45-59,2b91974a40
+Femenino,27,Doctorado,Casado/a,40,47,0,18-29,7cb15001d0
+Femenino,29,Enseñanza media,Casado/a,40,42,0,18-29,b88a73fc3e
+Femenino,31,Técnico,Soltero/a,40,42,0,30-44,df6cc76e41
+Femenino,49,No informado,Casado/a,42,52,0,45-59,3cfce5e616
+Masculino,33,Universitario,Casado/a,42,60,0,30-44,50d81eb27a
+Femenino,31,Enseñanza media,Casado/a,43,54,0,30-44,4ff2bcad81
+Masculino,59,No informado,Casado/a,43,60,0,45-59,027617b8f1
+Femenino,50,Universitario,Casado/a,43,45,0,45-59,9319c0e05f
+Masculino,47,Universitario,No informado,43,41,0,45-59,6cbe3fe539
+Femenino,51,Universitario,Soltero/a,44,50,0,45-59,f767c03250
+Masculino,69,Sin estudios,Casado/a,44,46,0,60+,d377e83d79
+Femenino,27,Universitario,Casado/a,46,51,0,18-29,f975d5e8cb
+Masculino,53,Enseñanza media,Soltero/a,46,46,0,45-59,c4dfde4f97
+Masculino,70,No informado,Casado/a,46,56,0,60+,d1d762d058
+Masculino,19,Universitario,Casado/a,46,55,0,18-29,5b45f3e8fa
+Femenino,67,Enseñanza media,Divorciado/a,47,52,0,60+,ef9100bf3e
+Femenino,54,Postgrado,Soltero/a,47,59,0,45-59,4e33c05ae1
+Masculino,63,Enseñanza media,Soltero/a,48,51,0,60+,3bd122d536
+Masculino,18,Sin estudios,Soltero/a,48,59,0,18-29,e0db5ddf51
+Femenino,43,Técnico,Casado/a,48,50,0,30-44,5ca3c0178c
+Femenino,68,Sin estudios,Soltero/a,48,48,0,60+,a25a9d7e29
+Masculino,19,Universitario,Casado/a,48,59,0,18-29,e8408fb650
+Femenino,32,Doctorado,Casado/a,48,47,0,30-44,1254f8e6c3
+Masculino,70,Universitario,Soltero/a,49,55,0,60+,2b02677c45
+Femenino,47,Universitario,Casado/a,49,42,0,45-59,b4fee51e9d
+Femenino,60,Universitario,No informado,50,49,0,60+,32a5597edc
+Femenino,60,Sin estudios,Casado/a,50,56,0,60+,835703eb33
+Masculino,59,Técnico,Soltero/a,54,47,0,45-59,1771a1d620
+Masculino,26,Universitario,Soltero/a,54,54,0,18-29,3e9c6be0e6
+Femenino,45,Universitario,Soltero/a,54,53,0,45-59,8e7c0985ce
+Masculino,40,Sin estudios,Soltero/a,54,48,0,30-44,ed0e5f5d77
+Femenino,23,Universitario,Divorciado/a,54,52,0,18-29,b9f3cbf438
+Femenino,49,Universitario,Casado/a,54,42,0,45-59,e0bff43912
+Masculino,57,Universitario,Casado/a,54,51,0,45-59,d14a5c18d0
+Masculino,38,No informado,No informado,54,55,0,30-44,7235a2f881
+Masculino,67,No informado,Casado/a,54,41,0,60+,e6b08726c8
+Femenino,46,Universitario,Casado/a,54,44,0,45-59,d4c44baf03
+Femenino,21,Universitario,Divorciado/a,54,57,0,18-29,3d185555eb
+Masculino,48,Universitario,Casado/a,54,46,0,45-59,626a0167ff
+Femenino,55,Enseñanza media,Soltero/a,57,58,0,45-59,31e4e5ecdf
+Femenino,22,Sin estudios,Soltero/a,57,55,0,18-29,26f09f6956
+Femenino,34,Enseñanza media,Soltero/a,58,60,0,30-44,70534b9c72
+Femenino,50,No informado,Casado/a,58,46,0,45-59,da2aa17160
+Femenino,68,Enseñanza media,Soltero/a,59,55,0,60+,a622180812
+Masculino,18,Enseñanza media,Soltero/a,59,41,0,18-29,76f984ee06
+Masculino,48,Universitario,Soltero/a,60,49,0,45-59,eb13879993
+Femenino,40,Universitario,Soltero/a,60,40,0,30-44,30cebebe66
+Femenino,32,No informado,Casado/a,60,42,0,30-44,7cefbc1161
+Masculino,24,Universitario,Casado/a,60,52,0,18-29,caadc8f5d5
+Femenino,47,Universitario,Casado/a,60,47,0,45-59,76e54b4d73
+Femenino,27,Doctorado,Casado/a,60,50,0,18-29,b16de3c43b
+Masculino,48,Técnico,Casado/a,61,42,0,45-59,d84231ef3b
+Masculino,20,No informado,Casado/a,61,49,0,18-29,a7ed9e44f1
+Femenino,23,Técnico,Soltero/a,62,41,0,18-29,ada91632f4
+Femenino,49,No informado,Casado/a,62,48,0,45-59,56e0b49a17
+Masculino,67,Universitario,Casado/a,62,59,0,60+,7c2e2827db
+Masculino,26,Universitario,Soltero/a,62,55,0,18-29,ce64a16de0
+Masculino,49,Enseñanza media,No informado,62,56,0,45-59,c1b4708b82
+Femenino,21,Postgrado,Casado/a,62,42,0,18-29,b3cd6b6340
+Femenino,66,Postgrado,Soltero/a,63,50,0,60+,fdfb67c878
+Masculino,54,Sin estudios,Casado/a,63,46,0,45-59,f5431ef3cd
+Masculino,68,No informado,Casado/a,63,43,0,60+,0ca15453f6
+Masculino,66,No informado,Divorciado/a,63,48,0,60+,4b358344c8
+Masculino,65,Universitario,Casado/a,63,52,0,60+,2a8cf756f0
+Femenino,19,No informado,Casado/a,63,54,0,18-29,96eba51cab
+Femenino,38,Enseñanza media,Divorciado/a,64,42,0,30-44,4d984616bc
+Masculino,19,Sin estudios,Casado/a,64,46,0,18-29,d9ff8698e8
+Femenino,18,Universitario,Soltero/a,65,48,0,18-29,5f82c10a7d
+Femenino,19,Universitario,Soltero/a,65,50,0,18-29,f3fe387d21
+Femenino,63,Enseñanza media,No informado,65,43,0,60+,ff3e2015f4
+Femenino,49,Enseñanza media,Soltero/a,65,59,0,45-59,84075219d3
+Femenino,51,Doctorado,Casado/a,67,43,0,45-59,2ee2640095
+Femenino,50,Enseñanza media,Casado/a,67,57,0,45-59,5bd72fbfca
+Masculino,27,Universitario,Soltero/a,67,56,0,18-29,32d12afaf5
+Femenino,38,Doctorado,Casado/a,67,40,0,30-44,7a5b388ac0
+Femenino,40,Enseñanza media,Casado/a,69,58,0,30-44,34e6748303
+Masculino,39,Enseñanza media,Soltero/a,69,91,0,30-44,7c21989689
+Femenino,23,Técnico,Soltero/a,70,29,0,18-29,143e8c52b1
+Femenino,31,Universitario,Soltero/a,70,77,0,30-44,65bc3b962b
+Masculino,43,Universitario,Soltero/a,71,35,0,30-44,c35af7c297
+Masculino,40,Universitario,Casado/a,71,95,0,30-44,6034202f30
+Masculino,59,Enseñanza media,Soltero/a,71,11,0,45-59,184d1e7926
+Masculino,38,Sin estudios,No informado,71,75,0,30-44,75c6f25cb5
+Masculino,47,Universitario,Casado/a,71,9,0,45-59,fcb4f5d7d2
+Masculino,39,No informado,Casado/a,71,75,0,30-44,cef6894d79
+Femenino,25,Universitario,Casado/a,72,34,0,18-29,61fa04751a
+Femenino,31,Universitario,Casado/a,72,71,0,30-44,ef631c1718
+Masculino,20,Doctorado,Soltero/a,73,5,0,18-29,868e6ab639
+Femenino,29,Universitario,Soltero/a,73,88,0,18-29,9c7dcbe484
+Femenino,44,Enseñanza media,Divorciado/a,73,7,0,30-44,770c85c435
+Masculino,32,Técnico,Divorciado/a,73,73,0,30-44,546a221272
+Masculino,19,Técnico,Casado/a,74,10,0,18-29,79f7bc66e0
+Femenino,35,Postgrado,Soltero/a,74,72,0,30-44,7d9d62fb44
+Femenino,57,Enseñanza media,Casado/a,75,5,0,45-59,3b09c0461e
+Masculino,32,No informado,Soltero/a,75,93,0,30-44,e89818d06f
+Femenino,28,Universitario,Casado/a,76,40,0,18-29,2f02e91a6e
+Femenino,32,Universitario,Soltero/a,76,87,0,30-44,e2916a0532
+Masculino,25,Técnico,Soltero/a,77,12,0,18-29,39e8bf5ebe
+Masculino,28,Sin estudios,Casado/a,77,97,0,18-29,25f15e133b
+Masculino,48,Universitario,Soltero/a,77,36,0,45-59,a73235d951
+Femenino,32,Universitario,Casado/a,77,74,0,30-44,e1e7d1c86e
+Femenino,34,Universitario,Casado/a,78,22,0,30-44,d330a83c39
+Masculino,34,Enseñanza media,Casado/a,78,90,0,30-44,eb8b5f21f1
+Masculino,43,Enseñanza media,Soltero/a,78,17,0,30-44,c6f69c2cdc
+Masculino,39,Universitario,Casado/a,78,88,0,30-44,d99730a342
+Femenino,44,Universitario,Soltero/a,78,20,0,30-44,d44dc8e7b8
+Femenino,38,Sin estudios,Soltero/a,78,76,0,30-44,1b903dfb4f
+Femenino,47,Técnico,Casado/a,78,16,0,45-59,50d3e1fa81
+Femenino,27,No informado,Casado/a,78,89,0,18-29,72b749c7ec
+Masculino,37,Enseñanza media,Soltero/a,78,1,0,30-44,81999b4a72
+Femenino,30,Doctorado,Casado/a,78,78,0,30-44,748f120ced
+Masculino,34,Sin estudios,Casado/a,78,1,0,30-44,32c75ad97c
+Femenino,30,Universitario,Divorciado/a,78,73,0,30-44,809d7db601
+Femenino,56,Enseñanza media,Casado/a,79,35,0,45-59,7d79ba0359
+Femenino,29,Técnico,Soltero/a,79,83,0,18-29,3a3ea3dbaf
+Masculino,19,Sin estudios,Casado/a,81,5,0,18-29,d88d861e86
+Femenino,31,No informado,Divorciado/a,81,93,0,30-44,9657b7d976
+Masculino,50,Sin estudios,Casado/a,85,26,0,45-59,8cb4008234
+Femenino,36,Sin estudios,Casado/a,85,75,0,30-44,b5e5943e7c
+Masculino,42,Sin estudios,Casado/a,86,20,0,30-44,0d3ec39701
+Femenino,33,Sin estudios,Casado/a,86,95,0,30-44,790681a94f
+Femenino,36,Universitario,Soltero/a,87,27,0,30-44,5c6982be40
+Masculino,32,Enseñanza media,Casado/a,87,63,0,30-44,d9ea7567cf
+Masculino,40,Sin estudios,Divorciado/a,87,13,0,30-44,0387f96418
+Masculino,28,Enseñanza media,Casado/a,87,75,0,18-29,5e59e5195b
+Masculino,36,No informado,Casado/a,87,10,0,30-44,f0d3016a51
+Masculino,36,Enseñanza media,Casado/a,87,92,0,30-44,d7ef2305e0
+Femenino,52,Enseñanza media,Casado/a,88,13,0,45-59,388a7bedd8
+Femenino,30,Universitario,Divorciado/a,88,86,0,30-44,1e9fc58fb0
+Masculino,58,Sin estudios,Casado/a,88,15,0,45-59,32f151be31
+Masculino,27,Universitario,Casado/a,88,69,0,18-29,e02c420196
+Masculino,59,Sin estudios,Soltero/a,93,14,0,45-59,56e32924e6
+Masculino,35,Sin estudios,Casado/a,93,90,0,30-44,41332e6b03
+Femenino,37,Sin estudios,Casado/a,97,32,0,30-44,903eeb9c21
+Femenino,32,Universitario,Casado/a,97,86,0,30-44,0b77af43a1
+Masculino,46,Sin estudios,Casado/a,98,15,0,45-59,570b676c84
+Femenino,29,Universitario,Casado/a,98,88,0,18-29,71f4287566
+Femenino,41,Universitario,Casado/a,99,39,0,30-44,dac9cf544b
+Masculino,30,Sin estudios,Soltero/a,99,97,0,30-44,9aa1ce3cbf
+Femenino,54,Postgrado,Soltero/a,101,24,0,45-59,2101034da3
+Masculino,28,Técnico,Soltero/a,101,68,0,18-29,842eea8eb7
+Femenino,41,Enseñanza media,Casado/a,103,17,0,30-44,d2f0cd3e12
+Femenino,36,Postgrado,Casado/a,103,85,0,30-44,7871e87a56
+Femenino,34,Universitario,Casado/a,103,23,0,30-44,1453a2948b
+Femenino,32,Universitario,No informado,103,69,0,30-44,e520ee3da1
+Masculino,33,Universitario,Casado/a,113,8,0,30-44,27b60ff3a1
+Femenino,38,Doctorado,Casado/a,113,91,0,30-44,2a27f2266b
+Femenino,47,Postgrado,Casado/a,120,16,0,45-59,5876770615
+Femenino,35,Enseñanza media,Casado/a,120,79,0,30-44,95fdafab0a
+Femenino,45,Enseñanza media,No informado,126,28,0,45-59,32bcc7bf1f
+Masculino,32,Sin estudios,Casado/a,126,74,0,30-44,28a870d454
+Masculino,32,Enseñanza media,Casado/a,137,18,1,30-44,1f36c9dba3
+Masculino,30,Técnico,Casado/a,137,83,1,30-44,0bafbdd2f6
