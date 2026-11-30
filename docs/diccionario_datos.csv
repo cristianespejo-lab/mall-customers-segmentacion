@@ -1,0 +1,10 @@
+variable,tipo,descripcion,valores
+genero,category,Género del cliente,"Femenino, Masculino"
+edad,int64,Edad del cliente en años,18 a 70
+educacion,category,Nivel educacional declarado,"Doctorado, Enseñanza media, No informado, Postgrado, Sin estudios, Técnico, Universitario"
+estado_civil,category,Estado civil declarado,"Casado/a, Divorciado/a, No informado, Soltero/a"
+ingreso_anual_kusd,int64,Ingreso anual en miles de USD (autodeclarado),15 a 137
+puntaje_gasto,int64,Índice de gasto asignado por el mall según historial de compra,1 a 99
+outlier_ingreso,int64,"1 si el ingreso supera el límite IQR, 0 si no","0, 1"
+grupo_edad,category,Tramo de edad creado a partir de 'edad',"18-29, 30-44, 45-59, 60+"
+id_seudonimo,str,Código seudónimo del cliente (reemplaza CustomerID),200 códigos únicos de 10 caracteres
