@@ -1,0 +1,34 @@
+# Segmentación de clientes de un centro comercial
+
+Proyecto de la asignatura **Diseño y Gestión de Proyectos de Datos** (Duoc UC).
+Autor: Cristian Espejo Quezada.
+
+## Problema de negocio
+El área de Marketing de un centro comercial no conoce los grupos naturales de clientes que existen
+según su perfil y su comportamiento de gasto. Por eso sus campañas son masivas e iguales para todos.
+El proyecto busca identificar segmentos de clientes para personalizar campañas (metodología CRISP-DM).
+
+## Fuente de datos
+- `Mall Customers.xlsx`: 200 clientes y 7 variables (encuesta voluntaria y tarjeta de fidelización).
+- Origen: AVA de la asignatura y Kaggle (simtoor/mall-customers).
+- La copia original se guarda sin cambios en `data/raw`.
+
+## Estructura del repositorio
+```
+data/raw/          datos originales (no se modifican)
+data/processed/    datos limpios generados por el notebook
+notebooks/         notebook de preparación y EDA
+docs/              diccionario de datos
+reports/figures/   gráficos usados en el informe
+BITACORA.md        registro de cambios del proyecto
+```
+
+## Cómo reproducir
+1. Abrir `notebooks/S6_preparacion_EDA.ipynb` en Google Colab o Jupyter.
+2. Ejecutar todas las celdas en orden (la primera celda clona el repositorio si se usa Colab).
+3. Se generan los archivos de `data/processed`, `docs` y `reports/figures`.
+
+## Buenas prácticas aplicadas
+- Datos crudos y procesados separados; el original nunca se sobrescribe.
+- Identificador del cliente seudonimizado; no se suben credenciales (`.gitignore`).
+- Cambios registrados con commits de Git y en `BITACORA.md`.

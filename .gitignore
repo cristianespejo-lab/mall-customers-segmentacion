@@ -1,0 +1,7 @@
+# Archivos temporales de Python y Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+# Credenciales y variables de entorno (nunca se suben)
+.env
+*.key
