@@ -3,6 +3,10 @@
 Proyecto de la asignatura **Diseño y Gestión de Proyectos de Datos** (Duoc UC).
 Autor: Cristian Espejo Quezada.
 
+Repositorio: https://github.com/cristianespejo-lab/mall-customers-segmentacion
+
+Abrir en Colab: https://colab.research.google.com/github/cristianespejo-lab/mall-customers-segmentacion/blob/main/notebooks/S6_preparacion_EDA.ipynb
+
 ## Problema de negocio
 El área de Marketing de un centro comercial no conoce los grupos naturales de clientes que existen
 según su perfil y su comportamiento de gasto. Por eso sus campañas son masivas e iguales para todos.

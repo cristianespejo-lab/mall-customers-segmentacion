@@ -11,6 +11,7 @@ Registro de las decisiones y cambios realizados. Complementa el historial de com
 | 2026-11-30 | v0.5 | Data Preparation | Normalización de nombres y textos, Unknown → "No informado", seudonimización del ID, `grupo_edad`, marca de outliers, codificación y escalamiento | Dejar un dataset consistente y apto para K-Means |
 | 2026-11-30 | v0.6 | Data Preparation | 8 validaciones automáticas (`assert`) y exportación a `data/processed` | Asegurar la consistencia final |
 | 2026-11-30 | v0.7 | EDA | Correlaciones, tablas por grupo, 4 gráficos y diccionario de datos | Encontrar patrones para segmentar clientes |
+| 2026-11-30 | v0.8 | Gestión | Se publica el repositorio en GitHub y se actualiza su URL en el notebook y el README | Permitir abrir el notebook en Colab y reproducir el análisis |
 
 ## Hallazgo del dataset
 El archivo del AVA trae 7 variables (incluye `Education` y `Marital Status`), dos más que las 5 consideradas en la
