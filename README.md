@@ -36,3 +36,4 @@ BITACORA.md        registro de cambios del proyecto
 - Datos crudos y procesados separados; el original nunca se sobrescribe.
 - Identificador del cliente seudonimizado; no se suben credenciales (`.gitignore`).
 - Cambios registrados con commits de Git y en `BITACORA.md`.
+- Análisis de sensibilidad del escalamiento (StandardScaler vs RobustScaler) en la sección 8b del notebook.
