@@ -21,7 +21,7 @@ El proyecto busca identificar segmentos de clientes para personalizar campañas 
 ```
 data/raw/          datos originales (no se modifican)
 data/processed/    datos limpios generados por el notebook
-notebooks/         notebook de preparación y EDA
+notebooks/         notebooks de preparación y EDA (S6) y visualización estratégica (S8)
 docs/              diccionario de datos
 reports/figures/   gráficos usados en el informe
 BITACORA.md        registro de cambios del proyecto
@@ -37,3 +37,6 @@ BITACORA.md        registro de cambios del proyecto
 - Identificador del cliente seudonimizado; no se suben credenciales (`.gitignore`).
 - Cambios registrados con commits de Git y en `BITACORA.md`.
 - Análisis de sensibilidad del escalamiento (StandardScaler vs RobustScaler) en la sección 8b del notebook.
+
+## Semana 8: evaluación y comunicación de resultados
+`notebooks/S8_visualizacion_estrategica.ipynb` reutiliza el dataset limpio (sin análisis nuevos) y genera `reports/figures/fig5_storytelling_oportunidad.png`, la visualización principal del informe de la Semana 8.
