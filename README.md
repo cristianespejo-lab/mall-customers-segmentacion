@@ -21,7 +21,7 @@ El proyecto busca identificar segmentos de clientes para personalizar campañas 
 ```
 data/raw/          datos originales (no se modifican)
 data/processed/    datos limpios generados por el notebook
-notebooks/         notebooks de preparación y EDA (S6) y visualización estratégica (S8)
+notebooks/         notebooks de preparación y EDA (S6), visualización estratégica (S8) y consolidación final (S9)
 docs/              diccionario de datos
 reports/figures/   gráficos usados en el informe
 BITACORA.md        registro de cambios del proyecto
@@ -40,3 +40,6 @@ BITACORA.md        registro de cambios del proyecto
 
 ## Semana 8: evaluación y comunicación de resultados
 `notebooks/S8_visualizacion_estrategica.ipynb` reutiliza el dataset limpio (sin análisis nuevos) y genera `reports/figures/fig5_storytelling_oportunidad.png`, la visualización principal del informe de la Semana 8.
+
+## Semana 9 (EFT): consolidación
+`notebooks/S9_consolidacion_segmentacion.ipynb` define el modelo final (K-Means, K = 6), los perfiles **Activar** (33 clientes) y **Retener** (39 clientes) y mide la estabilidad por remuestreo bootstrap (200 muestras). La estabilidad frente a poblaciones nuevas no está probada y se validará con los datos del piloto.

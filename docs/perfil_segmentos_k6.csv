@@ -1,0 +1,7 @@
+segmento,clientes,edad_media,ingreso_medio,gasto_medio,% base
+Ingreso bajo - gasto alto,23,25.0,25.3,77.6,11.5
+Ingreso bajo - gasto bajo,21,45.5,26.3,19.4,10.5
+Ingreso medio - maduro,45,56.3,54.3,49.1,22.5
+Ingreso medio - joven,39,26.8,57.1,48.1,19.5
+Retener,39,32.7,86.5,82.1,19.5
+Activar,33,41.9,88.9,17.0,16.5
