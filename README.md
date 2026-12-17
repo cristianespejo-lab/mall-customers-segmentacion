@@ -1,11 +1,11 @@
-# Segmentación de clientes de un centro comercial
+<img width="2170" height="1291" alt="image" src="https://github.com/user-attachments/assets/b524cad9-fb2c-4ed6-a4e4-0deacb6d90a3" /># Segmentación de clientes de un centro comercial
 
 Proyecto de la asignatura **Diseño y Gestión de Proyectos de Datos** (Duoc UC).
 Autor: Cristian Espejo Quezada.
 
 Repositorio: https://github.com/cristianespejo-lab/mall-customers-segmentacion
 
-Abrir en Colab: https://colab.research.google.com/github/cristianespejo-lab/mall-customers-segmentacion/blob/main/notebooks/S6_preparacion_EDA.ipynb
+Abrir en Colab: https://colab.research.google.com/github/cristianespejo-lab/mall-customers-segmentacion/blob/main/notebooks/S9_consolidacion_segmentacion.ipynb
 
 ## Problema de negocio
 El área de Marketing de un centro comercial no conoce los grupos naturales de clientes que existen
