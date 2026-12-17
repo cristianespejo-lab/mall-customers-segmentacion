@@ -28,7 +28,7 @@ BITACORA.md        registro de cambios del proyecto
 ```
 
 ## Cómo reproducir
-1. Abrir `notebooks/S6_preparacion_EDA.ipynb` en Google Colab o Jupyter.
+1. Abrir `notebooks/S9_consolidacion_segmentacion.ipynb` en Google Colab o Jupyter.
 2. Ejecutar todas las celdas en orden (la primera celda clona el repositorio si se usa Colab).
 3. Se generan los archivos de `data/processed`, `docs` y `reports/figures`.
 
